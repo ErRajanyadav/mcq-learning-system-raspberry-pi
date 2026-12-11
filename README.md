@@ -6,7 +6,7 @@ A touch-based MCQ learning system for students: teachers upload a PDF of questio
 **Guide:** Associate Prof. Dhara Dave · **HoD:** Dr. Hasmukh Koringa
 
 **Live demo (admin panel):** https://mcq-learning-system-raspberry-pi.onrender.com/
-**Full project report:** [`docs/DE_2B__Report.pdf`](docs/DE_2B__Report.pdf)
+**Full project report:** [`docs/Final_DE_report.pdf`](docs/Final_DE_report.pdf)
 
 ## How it works
 
